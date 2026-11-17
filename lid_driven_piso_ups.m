@@ -310,8 +310,8 @@ title('Horizontal centerline: y = Ly/2');
 
 %% Final residuals
 
-final_divergence = norm(B*w,Inf);
-momentum_residual = norm(M*w+G*p-b,Inf);
+final_divergence = norm(B*w,Inf)
+momentum_residual = norm(M*w+G*p-b,Inf)
 
 %% Second-order upwind derivatives
 
