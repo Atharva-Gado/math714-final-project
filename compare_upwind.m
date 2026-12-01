@@ -83,11 +83,9 @@ legend('First-order','Second-order','Location','best');
 grid on;
 
 subplot(2,2,[3 4]);
-semilogy(first.time,max(first.divergence_history,eps), ...
-    'b-');
+semilogy(first.time,max(first.divergence_history,eps),'b-');
 hold on;
-semilogy(second.time,max(second.divergence_history,eps), ...
-    'r--');
+semilogy(second.time,max(second.divergence_history,eps),'r--');
 xlabel('Time');
 ylabel('Maximum absolute divergence');
 title('Continuity check');
@@ -96,8 +94,6 @@ grid on;
 
 %% Final residuals
 
-fprintf('First-order:  divergence = %.3e, momentum residual = %.3e\n', ...
-    first.final_divergence,first.momentum_residual);
+fprintf('First-order:  divergence = %.3e, momentum residual = %.3e\n',first.final_divergence,first.momentum_residual);
 
-fprintf('Second-order: divergence = %.3e, momentum residual = %.3e\n', ...
-    second.final_divergence,second.momentum_residual);
+fprintf('Second-order: divergence = %.3e, momentum residual = %.3e\n',second.final_divergence,second.momentum_residual);
