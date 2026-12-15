@@ -138,7 +138,7 @@ if normType ==2
     exportgraphics(fig3,"figures/L2U_vs_eta.pdf",Resolution=300);
 else
     exportgraphics(fig1,"figures/LInfU.pdf",Resolution=300);
-    exportgraphics(fig2,"figures/LINfV.pdf",Resolution=300);
+    exportgraphics(fig2,"figures/LInfV.pdf",Resolution=300);
     exportgraphics(fig3,"figures/LInfU_vs_eta.pdf",Resolution=300);
 end
 
