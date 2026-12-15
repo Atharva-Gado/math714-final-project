@@ -53,4 +53,3 @@ Run scripts by name with the **case folder** as the current directory. Scripts r
 
 For the deep cavity, set `Ly = 2`, `J = 2*I`, and `upwindStrings = ["COMPACT4"]`. For the saved Re = 400 case, set `grids = 64` and select `COMPACT4/N64.mat` in the rectangle visualization script.
 
-[Archive](archive/) contains the earlier standalone upwind solvers and an alternate Re = 100 velocity-error figure. The final workflow uses only the scripts in `matlabScripts/`.
